@@ -16,8 +16,10 @@ Dự án Sunshine City mang đến cho quý khách hàng n hững căn hộ tuy�
 Mặt Bằng Dự Án Sunshine City
 
 ![](https://i.imgur.com/0RNq7nL.jpg)
+
 Mặt Bằng Tòa S1 & S2 – Sunshine City
-![](![](https://i.imgur.com/0RNq7nL.jpg))
+
+![](http://imageshack.com/a/img922/9810/vRenrn.jpg)
 
 Khi quý quách mua căn hộ chung cư Sunshine City trong thời gian này chủ đầu tư sẽ có nhiều chính sách ưu đãi hấp dẫn như:
 
